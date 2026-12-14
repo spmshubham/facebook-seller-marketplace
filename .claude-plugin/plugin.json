@@ -1,0 +1,10 @@
+{
+  "name": "marketplace-seller-helper",
+  "displayName": "Marketplace Seller Helper",
+  "version": "1.0.0",
+  "description": "Sell used items on local marketplaces: photos to listings, price research, approved posting, buyer replies, pickup and a results dashboard. Works with Facebook Marketplace; not affiliated with Meta.",
+  "author": { "name": "Shubham Srivastava" },
+  "license": "MIT",
+  "homepage": "https://github.com/spmshubham/facebook-seller-marketplace",
+  "repository": "https://github.com/spmshubham/facebook-seller-marketplace"
+}
