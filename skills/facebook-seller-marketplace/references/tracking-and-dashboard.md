@@ -4,7 +4,7 @@ The dashboard is both the seller's analytics portal and the tracker's storage, s
 
 ## Set up
 1. If the session offers artifact types, list them and create one from the dashboard type ("Data"), titled "Marketplace seller dashboard". Follow the type's own instructions; where they differ from this file, they win.
-2. Write in one batch: `dash/meta` `{"title": "Marketplace seller dashboard"}`, the datasets below, and `files/index.html` as `{"text": <contents of assets/dashboard.html, unchanged>}`.
+2. Write in one batch: `dash/meta` `{"title": "Marketplace seller dashboard"}`, the datasets below, and `files/index.html` as `{"text": <the page you write from "The dashboard page" below>}`.
 
 Datasets, each `datasets/<id>` = `{title, description, source: {kind: "store", path: <id>}}` for ids `items`, `buyers`, `queries`, `traffic`, `runs`.
 
@@ -48,3 +48,17 @@ Traffic: once a day, record what Facebook shows the seller for each listing (vie
 | Funnel | inquired, replied, negotiating, pickup proposed, pickup confirmed, sold | fix the biggest drop |
 | Channel results | chats and sales per channel | drop groups that bring nothing |
 | Health | no-shows, scam flags, run errors | |
+
+## The dashboard page
+Write one self-contained page to this layout, using the dashboard type's own components and theme. No external scripts, images or network requests. Show every value from the data as text, never as markup.
+
+From top to bottom:
+1. Title, then one line: "N of M listed items sold; open questions for you: N." With no listings, say the numbers appear after the first item is listed.
+2. Four cards: items listed, buyers followed up, items sold, queries addressed.
+3. "Speed and outcome" cards: sell-through, median days to sell, price realised, value sold, median hours to first reply, answered without you, waiting on you, no-shows / scam flags.
+4. "Buyer funnel": one bar per stage in order; each counts the buyers who reached that stage or a later one.
+5. "Traffic by item" table: item, status, days listed, views, saves, chats, chat rate. Use the latest traffic record for each item.
+6. "Where buyers come from" table: channel, chats, sales.
+7. Time of the last buyer check, replies sent and any warning.
+
+Calculate metrics as the table above defines them. Show a dash where there is nothing to divide by or a value was not recorded. The page must stay readable on a phone, so let tables scroll sideways. Before sharing the link, check that the page loads with no data.

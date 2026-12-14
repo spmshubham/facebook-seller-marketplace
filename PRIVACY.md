@@ -2,7 +2,7 @@
 
 Last updated: 14 December 2026
 
-This plugin is a set of instructions and a dashboard page. Its author runs no server and receives no data from it.
+This plugin is a set of instructions. Its author runs no server and receives no data from it.
 
 ## What Claude handles when you use it
 - Photos and details of items you want to sell.
